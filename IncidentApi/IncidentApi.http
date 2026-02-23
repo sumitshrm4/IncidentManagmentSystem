@@ -1,0 +1,6 @@
+@IncidentApi_HostAddress = http://localhost:5043
+
+GET {{IncidentApi_HostAddress}}/IncidentsController/
+Accept: application/json
+
+###
